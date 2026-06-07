@@ -1,0 +1,20 @@
+{
+    "1": {
+        "id": 1,
+        "nombre": "Teclado",
+        "precio": 740,
+        "cantidad": 9
+    },
+    "2": {
+        "id": 2,
+        "nombre": "Mouse",
+        "precio": 650,
+        "cantidad": 5
+    },
+    "3": {
+        "nombre": "Monitor",
+        "precio": 2400,
+        "cantidad": 19,
+        "id": 3
+    }
+}
